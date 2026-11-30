@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 82">
+  <title>NITI Hair</title>
+  <g transform="translate(8 10)">
+    <g fill="none" stroke="#28221c" stroke-width="2.35" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M0 0V62 M38.318 0V62"/>
+    <path d="M0 0 C3.335 1.208 6.650 2.806 9.860 4.805 C13.071 6.804 16.175 9.206 19.079 12.003 C21.984 14.799 24.689 17.992 27.099 21.553 C29.508 25.114 31.622 29.043 33.346 33.292 C35.069 37.540 36.402 42.107 37.258 46.919 C38.114 51.732 38.492 56.791 38.318 62.000"/>
+  </g>
+  </g>
+  <g fill="none" stroke="#28221c" stroke-width="2.25" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M73 53V17L102 53V17 M123 17V53 M142 17H173 M157.5 17V53 M195 17V53"/>
+  </g>
+  <g fill="none" stroke="#28221c" stroke-width="1.2" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M73 63V73 M80 63V73 M73 68H80 M87 73L91.5 63L96 73 M89 69.6H94.2 M103 63V73 M110 73V63H114.5C118.3 63 118.3 68.3 114.5 68.3H110 M114.1 68.3L118 73"/>
+  </g>
+</svg>
